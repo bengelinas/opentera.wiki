@@ -128,19 +128,19 @@ git clone --recursive -b dev-new-ui https://github.com/introlab/openteraplus.git
 2. Create a folder under you main disk (C:\) with the following structure :
 `C:\Libs\ffmpeg`
 __This path is case sensitive.__ 
-3. Download the 'Dev' and 'Shared' branch of the Ffmpeg program
+3. Download the 'Dev' and 'Shared' branch of the Ffmpeg program  
 __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
 4. Unzip the content of the two folders and copy the content of the two into `C:\Libs\ffmpeg`
    It will be necessary to overwrite some content as the 'Dev' and 'Shared' has some common elements.
    The final structure should look like this :
-C:\Libs\ffmpeg\bin
-...\doc
-...\examples
-...\include
-...\lib
-...\presets
-...\LICENCE.txt
-...\README.txt
+C:\Libs\ffmpeg\bin  
+...\doc  
+...\examples  
+...\include  
+...\lib  
+...\presets  
+...\LICENCE.txt  
+...\README.txt  
 5. Open the CMakeLists.txt file from `...\openteraplus\CMakeLists.txt` with Qt Creator
 6. Left click on the project and execute CMake
 7. Build the application
