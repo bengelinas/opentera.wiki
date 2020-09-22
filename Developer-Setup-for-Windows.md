@@ -11,6 +11,7 @@ $  git clone --recursive -b dev https://github.com/introlab/opentera.git
 
 ##### 1. Install Visual Studio C++ 2017 Community Edition
 __[Visual Studio C++ 2017 Community Edition](https://visualstudio.microsoft.com/fr/vs/older-downloads/)__
+![ ](VSC2017.png)
 #### 2. Install Qt Creator 5.14.2
 __[Qt's download page](https://www.qt.io/download-open-source)__
 This steop will require you to get a free Qt account.
@@ -35,7 +36,7 @@ Under Developer and Designer tools
  - Debugging tools for Windows
  - CMake 3.17.1 64-bit
  - Ninja 1.10.0
- 
+ ![ ](Qt.png)
 #### 3. Install Miniconda 3
 __[Miniconda 3](https://conda.io/miniconda.html)__
 #### 4. Install PyCharm Community Edition 
@@ -58,8 +59,10 @@ __[NodeJS](https://nodejs.org/en/)__
 
 1. Open the pgAdmin4 program
 2. It should've opened a web page, use the password created at step 5 of the requirements section.
+![ ](PGAdmin_pw.png)
 3. On the left side, click on PostgreSQL and then Databases. Select one of the database.
 4. On the toolbar, click on the Tools menu and select the Query tool option. If the option is greyed out, make sure you have a database selected.
+![As you can see, my databases are already created](Query_tool.png)
 5. Once the text editor is opened, type the following commands one by one :  
 ```sh
 $  create database openteralogs;
