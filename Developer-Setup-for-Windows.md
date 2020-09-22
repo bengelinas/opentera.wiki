@@ -54,6 +54,45 @@ __[OpenSSL](https://slproweb.com/products/Win32OpenSSL.html)__
 #### 9. Install NodeJS
 __[NodeJS](https://nodejs.org/en/)__
 
+## Database Creation
+
+1. Open the pgAdmin4 program
+2. It should've opened a web page, use the password created at step 5 of the requirements section.
+3. On the left side, click on PostgreSQL and then Databases. Select one of the database.
+4. On the toolbar, click on the Tools menu and select the Query tool option. If the option is greyed out, make sure you have a database selected.
+5. Once the text editor is opened, type the following commands one by one :  
+```sh
+$  create database openteralogs;
+```
+```sh
+$  create database test;
+```
+```sh
+$  create database openterafiles;
+```
+```sh
+$  create database videodispatch;
+```
+```sh
+$  create database bureauactif;
+```
+Each time, run the script. It should create the database.
+6. Make an update of the database by refreshing your browser
+7. Open the Query tool again, and input the following code, all at once this time :
+```sh
+$  user TeraAgent with encrypted password 'tera';
+$  grant all privileges on database test to TeraAgent;
+$  ALTER USER TeraAgent WITH PASSWORD 'tera';
+$  grant all privileges on database openteralogs to TeraAgent;
+$  grant all privileges on database openterafiles to TeraAgent;
+$  create user videodispatch with encrypted password 'videodispatch';
+$  grant all privileges on database videodispatch to videodispatch;
+$  ALTER USER videodispatch WITH PASSWORD 'videodispatch';
+$  create user bureauactif with encrypted password 'bureauactif';
+$  grant all privileges on database bureauactif to bureauactif;
+$  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
+```
+
 ## Tera Server Setup
 #### Qt Creator 
 1. Open the CMakeLists.txt file with Qt creator (`...\teraserver\CMakeLists.txt`) and execute the CMake
@@ -70,10 +109,10 @@ __[NodeJS](https://nodejs.org/en/)__
 1. Open a terminal in the `...\teraserver\easyrtc` folder.
 2. Input the following
 ```sh
-npm install
+$  npm install
 ```
 #### PyCharm
-1. Open PyCharm ont the folder `...\teraserver\python`
+1. Open PyCharm on the folder `...\teraserver\python`
 2. In Files -> Settings-> Project : python -> Python Interpreter, click on the show all option in the selection bar.
 3. In the Virtualenv tab, choose the existing environment. Change the interpreter to the following :
 `...\teraserver\python\env\python-3.8\python.exe`
@@ -82,14 +121,14 @@ npm install
 #### Nginx 
 1. In the `...\teraserver\python\config` folder create the following files :
 - start_nginx.bet
-- stop_nginx.bet
+- stop_nginx.bet  
 Theses files can be created from .txt files. Make sure that Windows does show the complete extension of the file as it can result in having a start_nginx.bat.txt file instead.
 2. Edit the two files as such 
 - start_nginx.bat
 ```sh
-@echo off
-cd ''complete path to nginx folder''
-start nginx -c ''complete path of config file'' -p ''complete path to nginx folder''
+$  @echo off
+$  cd ''complete path to nginx folder''
+$  start nginx -c ''complete path of config file'' -p ''complete path to nginx folder''
 ```
 As an example, 
 ```sh
@@ -99,9 +138,9 @@ start nginx -c C:\User\opentera\teraserver\python\config\nginx.conf -p C:\User\n
 ```
 - stop_nginx.bat
 ```sh
-@echo off
-cd ''complete path to nginx folder''
-nginx -s quit
+$  @echo off
+$  cd ''complete path to nginx folder''
+$  nginx -s quit
 ```
 As an example,
 ```sh
@@ -111,9 +150,9 @@ nginx -s quit
 ```
 If you used absolute paths, the .bat files can be moved elsewhere for convenience. 
 
-#### Start the TeraServer
+## Start the TeraServer
 At each computer start, the following steps should be taken to ensure the operation of the server : 
-1. Executer the start_nginx.bat file
+1. Execute the start_nginx.bat file
 2. In PyCharm , execute the TeraServer.py code
 A method to ensure the success of the operation, try to acess in your internet browser the documentation adress :
 __[https://localhost:40075/doc](http://nginx.org/download/)__
@@ -125,14 +164,15 @@ It is mandatory to have OpenTera correctly installed to gain acess to OpenTera+.
 ```sh
 git clone --recursive -b dev-new-ui https://github.com/introlab/openteraplus.git
 ```
-2. Create a folder under you main disk (C:\) with the following structure :
-`C:\Libs\ffmpeg`
+2. Create a folder under you main disk (C:\) with the following structure :  
+`C:\Libs\ffmpeg`  
 __This path is case sensitive.__ 
 3. Download the 'Dev' and 'Shared' branch of the Ffmpeg program  
 __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
 4. Unzip the content of the two folders and copy the content of the two into `C:\Libs\ffmpeg`
    It will be necessary to overwrite some content as the 'Dev' and 'Shared' has some common elements.
-   The final structure should look like this :
+   The final structure should look like this :  
+   
 C:\Libs\ffmpeg\bin  
 ...\doc  
 ...\examples  
@@ -141,12 +181,13 @@ C:\Libs\ffmpeg\bin
 ...\presets  
 ...\LICENCE.txt  
 ...\README.txt  
+  
 5. Open the CMakeLists.txt file from `...\openteraplus\CMakeLists.txt` with Qt Creator
 6. Left click on the project and execute CMake
 7. Build the application
 8. In the left tool bar, choose the following debug options :
-Project : OpenTeraPlus
-Compiler : Debug
-Execute : TeraClient
+Project : OpenTeraPlus  
+Compiler : Debug  
+Execute : TeraClient  
 
 If you execute the program, the logging page should pop-op : 
