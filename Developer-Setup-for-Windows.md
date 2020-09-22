@@ -96,7 +96,7 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 ## Tera Server Setup
 #### Qt Creator 
 1. Open the CMakeLists.txt file with Qt creator (`...\teraserver\CMakeLists.txt`) and execute the CMake
-[[images/CMake.png]]
+[[/images/CMake.png]]
 
 2. Choose the 5.14.2 Desktop application
 3. On the left hand side menu, go into the Project tab.
