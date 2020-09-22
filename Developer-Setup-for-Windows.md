@@ -118,7 +118,7 @@ $  npm install
 1. Open PyCharm on the folder `...\teraserver\python`
 2. In Files -> Settings-> Project : python -> Python Interpreter, click on the show all option in the selection bar.
 3. In the Virtualenv tab, choose the existing environment. Change the interpreter to the following :
-`...\teraserver\python\env\python-3.8\python.exe`
+`...\teraserver\python\env\python-3.8\python.exe`  
 The end result should look like this :  
 ![ ](images/Windows/PyCharm.PNG)
 4. Generate the SSL certificates by opening the CreatesCertificates.py and execute it.
