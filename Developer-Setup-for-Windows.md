@@ -189,3 +189,5 @@ Execute : TeraClient
 
 If you execute the program, the logging page should pop-op : 
    ![ ](images/Windows/teraplus_ui.PNG)  
+   
+ The User Code and the password will be given by system owner. PLease refer to doumdi : dominic.letourneau@usherbrooke.ca
