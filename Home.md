@@ -1,1 +1,1 @@
-Welcome to the opentera wiki!
+Welcome to the OpenTera wiki!
