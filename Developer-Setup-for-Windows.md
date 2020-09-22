@@ -42,13 +42,13 @@ __[Miniconda 3](https://conda.io/miniconda.html)__
 #### 4. Install PyCharm Community Edition 
 Install the latest edition here : __[PyCharm](https://www.jetbrains.com/pycharm/)__
 #### 5. Install PostgreSQL Version 12
-__[PostgreSQL](https://www.postgresql.org/download/)__
+__[PostgreSQL](https://www.postgresql.org/download/)__  
 During the installation, choose a password and note it. It will be needed later. 
 Do not install the stack manager when prompted.
 #### 6. Install Redis server V3.2.1
 __[Redis Server](https://github.com/MicrosoftArchive/redis/releases)__
 #### 7. Install Nginx 1.19.2
-__[Nginx 1.19.2](http://nginx.org/download/)__
+__[Nginx 1.19.2](http://nginx.org/download/)__  
 Once downloaded, unzip the content in a known location. You will need the path of that location later on.
 #### 8. Install OpenSSL
 __[OpenSSL](https://slproweb.com/products/Win32OpenSSL.html)__
@@ -67,19 +67,19 @@ As you can see, my databases are already created. Continue on the following step
 5. Once the text editor is opened, type the following commands one by one :  
 ```sh
 $  create database openteralogs;
-```
+```  
 ```sh
 $  create database test;
-```
+```  
 ```sh
 $  create database openterafiles;
-```
+```  
 ```sh
 $  create database videodispatch;
-```
+```  
 ```sh
 $  create database bureauactif;
-```
+```  
 Run each command individually. It should create the database.  
 6. Make an update of the database by refreshing your browser  
 7. Open the Query tool again, and input the following code, all at once this time :
@@ -185,9 +185,7 @@ __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
 Project : OpenTeraPlus  
 Compiler : Debug  
 Execute : TeraClient  
-   ![ ](images/Windows/debug.PNG) 
-
-If you execute the program, the logging page should pop-op : 
-   ![ ](images/Windows/teraplus_ui.PNG)  
-   
- The user code and the password will be given by system owner. Please refer to doumdi : dominic.letourneau@usherbrooke.ca
+![ ](images/Windows/debug.PNG)  
+If you execute the program, the logging page should pop-op :  
+![ ](images/Windows/teraplus_ui.PNG)  
+The user code and the password will be given by system owner. Please refer to doumdi : dominic.letourneau@usherbrooke.ca
