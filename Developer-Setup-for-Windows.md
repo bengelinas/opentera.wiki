@@ -4,7 +4,7 @@ Last revision : 2020-09-22
 
 To get started with this project and develop, clone the following directory and choose the dev branch. You can copy the following command in a command window :
 ```sh
-git clone --recursive -b dev https://github.com/introlab/opentera.git
+$  git clone --recursive -b dev https://github.com/introlab/opentera.git
 ```
 
 ## Requirements
@@ -96,7 +96,7 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 ## Tera Server Setup
 #### Qt Creator 
 1. Open the CMakeLists.txt file with Qt creator (`...\teraserver\CMakeLists.txt`) and execute the CMake
-![A test image](CMake.png)
+[[images/CMake.png]]
 
 2. Choose the 5.14.2 Desktop application
 3. On the left hand side menu, go into the Project tab.
@@ -162,7 +162,7 @@ It is mandatory to have OpenTera correctly installed to gain acess to OpenTera+.
 
 1. Clone the following directory with the submodules using :
 ```sh
-git clone --recursive -b dev-new-ui https://github.com/introlab/openteraplus.git
+$  git clone --recursive -b dev-new-ui https://github.com/introlab/openteraplus.git
 ```
 2. Create a folder under you main disk (C:\) with the following structure :  
 `C:\Libs\ffmpeg`  
