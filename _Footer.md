@@ -1,1 +1,1 @@
-IntRoLab / CDRV Université de Sherbrooke
+Provided by [IntRoLab](https://introlab.3it.usherbrooke.ca)/[ESTRAD](https://www.telereadaptation.com/en/), Université de Sherbrooke, Québec, Canada.
