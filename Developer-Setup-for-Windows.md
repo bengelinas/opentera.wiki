@@ -11,10 +11,10 @@ $  git clone --recursive -b dev https://github.com/introlab/opentera.git
 
 ##### 1. Install Visual Studio C++ 2017 Community Edition
 __[Visual Studio C++ 2017 Community Edition](https://visualstudio.microsoft.com/fr/vs/older-downloads/)__  
-![ ](VSC2017.PNG)
+![ ](images/Windows/VSC2017.PNG)
 #### 2. Install Qt Creator 5.14.2
 __[Qt's download page](https://www.qt.io/download-open-source)__
-This steop will require you to get a free Qt account.
+This step will require you to get a free Qt account.
 
 During the install, use default settings and diretories. Also, when choosing the 5.14.2 version, only install the following :
  - MSVC 2017 64-bit (ie. Qt Charts, Qt Quick 3D, Qt ___, Etc.)
@@ -36,7 +36,7 @@ Under Developer and Designer tools
  - Debugging tools for Windows
  - CMake 3.17.1 64-bit
  - Ninja 1.10.0  
- ![ ](Qt.PNG)
+ ![ ](images/Windows/Qt.PNG)
 #### 3. Install Miniconda 3
 __[Miniconda 3](https://conda.io/miniconda.html)__
 #### 4. Install PyCharm Community Edition 
@@ -59,10 +59,10 @@ __[NodeJS](https://nodejs.org/en/)__
 
 1. Open the pgAdmin4 program
 2. It should've opened a web page, use the password created at step 5 of the requirements section.   
-![ ](PGAdmin_pw.PNG)
+![ ](images/Windows/PGAdmin_pw.PNG)
 3. On the left side, click on PostgreSQL and then Databases. Select one of the database.
 4. On the toolbar, click on the Tools menu and select the Query tool option. If the option is greyed out, make sure you have a database selected.
-![As you can see, my databases are already created. Continue on the following steps](Query_tool.png)
+![As you can see, my databases are already created. Continue on the following steps](images/Windows/Query_tool.PNG)
 5. Once the text editor is opened, type the following commands one by one :  
 ```sh
 $  create database openteralogs;
@@ -99,7 +99,7 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 ## Tera Server Setup
 #### Qt Creator 
 1. Open the CMakeLists.txt file with Qt creator (`...\teraserver\CMakeLists.txt`) and execute the CMake  
-![ ](images/CMake.PNG)
+![ ](images/Windows/CMake.PNG)
 
 2. Choose the 5.14.2 Desktop application
 3. On the left hand side menu, go into the Project tab.
