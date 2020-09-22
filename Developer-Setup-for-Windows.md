@@ -9,7 +9,7 @@ $  git clone --recursive -b dev https://github.com/introlab/opentera.git
 
 ## Requirements
 
-##### 1. Install Visual Studio C++ 2017 Community Edition
+#### 1. Install Visual Studio C++ 2017 Community Edition
 __[Visual Studio C++ 2017 Community Edition](https://visualstudio.microsoft.com/fr/vs/older-downloads/)__  
 ![ ](images/Windows/VSC2017.PNG)
 #### 2. Install Qt Creator 5.14.2
@@ -80,8 +80,8 @@ $  create database videodispatch;
 ```sh
 $  create database bureauactif;
 ```
-Each time, run the script. It should create the database.
-6. Make an update of the database by refreshing your browser
+Run each command individually. It should create the database.  
+6. Make an update of the database by refreshing your browser  
 7. Open the Query tool again, and input the following code, all at once this time :
 ```sh
 $  user TeraAgent with encrypted password 'tera';
@@ -104,8 +104,8 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 3. On the left hand side menu, go into the Project tab.
 4. Change the Build steps to only 'python -env' and execute the CMake
 ![ ](images/Windows/CMake.PNG)
-6. Go back into the Project tab and change the Build Steps to 'python -all'
-7. execute the CMake again and build the project
+5. Go back into the Project tab and change the Build Steps to 'python -all'
+6. Execute the CMake again and build the project
 
 #### NodeJS installation
 1. Open a terminal in the `...\teraserver\easyrtc` folder.
@@ -181,7 +181,7 @@ __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
 5. Open the CMakeLists.txt file from `...\openteraplus\CMakeLists.txt` with Qt Creator
 6. Left click on the project and execute CMake
 7. Build the application
-8. In the left tool bar, choose the following debug options :
+8. In the left tool bar, choose the following debug options :  
 Project : OpenTeraPlus  
 Compiler : Debug  
 Execute : TeraClient  
@@ -190,4 +190,4 @@ Execute : TeraClient
 If you execute the program, the logging page should pop-op : 
    ![ ](images/Windows/teraplus_ui.PNG)  
    
- The User Code and the password will be given by system owner. PLease refer to doumdi : dominic.letourneau@usherbrooke.ca
+ The user code and the password will be given by system owner. Please refer to doumdi : dominic.letourneau@usherbrooke.ca
