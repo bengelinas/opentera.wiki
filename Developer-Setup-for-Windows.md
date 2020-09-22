@@ -134,13 +134,13 @@ __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
    It will be necessary to overwrite some content as the 'Dev' and 'Shared' has some common elements.
    The final structure should look like this :
 C:\Libs\ffmpeg\bin
-	   ...\doc
-	   ...\examples
-	   ...\include
-	   ...\lib
-	   ...\presets
-	   ...\LICENCE.txt
-	   ...\README.txt
+...\doc
+...\examples
+...\include
+...\lib
+...\presets
+...\LICENCE.txt
+...\README.txt
 5. Open the CMakeLists.txt file from `...\openteraplus\CMakeLists.txt` with Qt Creator
 6. Left click on the project and execute CMake
 7. Build the application
