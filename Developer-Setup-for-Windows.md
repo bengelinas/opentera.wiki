@@ -61,8 +61,9 @@ __[NodeJS](https://nodejs.org/en/)__
 2. It should've opened a web page, use the password created at step 5 of the requirements section.   
 ![ ](images/Windows/PGAdmin_pw.PNG)
 3. On the left side, click on PostgreSQL and then Databases. Select one of the database.
-4. On the toolbar, click on the Tools menu and select the Query tool option. If the option is greyed out, make sure you have a database selected.
-![As you can see, my databases are already created. Continue on the following steps](images/Windows/Query_tool.PNG)
+4. On the toolbar, click on the Tools menu and select the Query tool option. If the option is greyed out, make sure you have a database selected.  
+![ ](images/Windows/Query_tool.PNG)  
+As you can see, my databases are already created. Continue on the following steps.
 5. Once the text editor is opened, type the following commands one by one :  
 ```sh
 $  create database openteralogs;
@@ -99,14 +100,12 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 ## Tera Server Setup
 #### Qt Creator 
 1. Open the CMakeLists.txt file with Qt creator (`...\teraserver\CMakeLists.txt`) and execute the CMake  
-![ ](images/Windows/CMake.PNG)
-
-2. Choose the 5.14.2 Desktop application
+2. Choose the 5.14.2 Desktop application 
 3. On the left hand side menu, go into the Project tab.
-4. Change the Build steps to only 'python -env' 
-5. Build the project (Ctrl-B)
+4. Change the Build steps to only 'python -env' and execute the CMake
+![ ](images/Windows/CMake.PNG)
 6. Go back into the Project tab and change the Build Steps to 'python -all'
-7. Rebuild the project
+7. execute the CMake again and build the project
 
 #### NodeJS installation
 1. Open a terminal in the `...\teraserver\easyrtc` folder.
@@ -114,11 +113,14 @@ $  ALTER USER bureauactif WITH PASSWORD 'bureauactif';
 ```sh
 $  npm install
 ```
+
 #### PyCharm
 1. Open PyCharm on the folder `...\teraserver\python`
 2. In Files -> Settings-> Project : python -> Python Interpreter, click on the show all option in the selection bar.
 3. In the Virtualenv tab, choose the existing environment. Change the interpreter to the following :
 `...\teraserver\python\env\python-3.8\python.exe`
+The end result should look like this :  
+![ ](images/Windows/PyCharm.PNG)
 4. Generate the SSL certificates by opening the CreatesCertificates.py and execute it.
 
 #### Nginx 
@@ -175,16 +177,7 @@ __[Dev and Shared](https://ffmpeg.zeranoe.com/builds/)__
 4. Unzip the content of the two folders and copy the content of the two into `C:\Libs\ffmpeg`
    It will be necessary to overwrite some content as the 'Dev' and 'Shared' has some common elements.
    The final structure should look like this :  
-   
-C:\Libs\ffmpeg\bin  
-...\doc  
-...\examples  
-...\include  
-...\lib  
-...\presets  
-...\LICENCE.txt  
-...\README.txt  
-  
+   ![ ](images/Windows/ffmpeg.PNG)  
 5. Open the CMakeLists.txt file from `...\openteraplus\CMakeLists.txt` with Qt Creator
 6. Left click on the project and execute CMake
 7. Build the application
@@ -192,5 +185,7 @@ C:\Libs\ffmpeg\bin
 Project : OpenTeraPlus  
 Compiler : Debug  
 Execute : TeraClient  
+   ![ ](images/Windows/debug.PNG) 
 
 If you execute the program, the logging page should pop-op : 
+   ![ ](images/Windows/teraplus_ui.PNG)  
