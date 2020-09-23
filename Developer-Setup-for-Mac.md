@@ -1,2 +1,2 @@
 TODO Instructions.  
-![ ](images/Mac/coming_soon.PNG)
+![ ](images/Mac/coming_soon.png)
