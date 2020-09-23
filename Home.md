@@ -1,6 +1,7 @@
-Welcome to the OpenTera wiki!
+Welcome to the OpenTera Wiki!
 
 Links
-* OpenTeraPlus UI[Qt Client](https://github.com/introlab/openteraplus)
+* OpenTeraPlus UI  
+[Qt Client](https://github.com/introlab/openteraplus)
 
 
