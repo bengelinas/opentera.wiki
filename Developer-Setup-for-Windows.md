@@ -1,6 +1,6 @@
 # Getting Started for Developers - Windows 10 x64 Edition
-Author : Philippe Arsenault
-Last revision : 2020-09-22
+Author : Philippe Arsenault  
+Last revision : 2020-09-23
 
 To get started with this project and develop, clone the following directory and choose the dev branch. You can copy the following command in a command window :
 ```sh
