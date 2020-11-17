@@ -45,8 +45,8 @@ Install the latest edition here : __[PyCharm](https://www.jetbrains.com/pycharm/
 __[PostgreSQL](https://www.postgresql.org/download/)__  
 During the installation, choose a password and note it. It will be needed later. 
 Do not install the stack manager when prompted.
-#### 6. Install Redis server V3.2.1
-__[Redis Server](https://github.com/MicrosoftArchive/redis/releases)__
+#### 6. Install Redis server V5.0.10
+__[Redis Server](https://github.com/tporadowski/redis/releases)__
 #### 7. Install Nginx 1.19.2
 __[Nginx 1.19.2](http://nginx.org/download/)__  
 Once downloaded, unzip the content in a known location. You will need the path of that location later on.
