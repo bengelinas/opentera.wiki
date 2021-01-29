@@ -31,7 +31,14 @@ Applications of the OpenTera backend are not limited to research projects, and c
 * Access roles and access levels
 * About security
 
+## Core Services documentation
+
+* Tera server service
+* Logging service
+* File transfer service
+* Videorehab service
+
 ## References and links
-* [OpenTeraPlus] (https://github.com/introlab/openteraplus) (C++ client for OpenTera) 
+* [OpenTeraPlus](https://github.com/introlab/openteraplus) (C++ client for OpenTera) 
 
 
