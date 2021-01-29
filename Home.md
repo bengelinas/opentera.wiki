@@ -17,26 +17,27 @@ Applications of the OpenTera backend are not limited to research projects, and c
 
 ## Getting started
 
-* Architecture overview
-* Development setup guides
-* Creating a new service based on OpenTera
-* Deploying OpenTera on a server
+* [Architecture overview](Architecture_Overview)
+* [Development setup guides](Developers)
+* [Creating a new service based on OpenTera](Service-Creation)
+* [Deploying OpenTera on a server](Deployment)
 
 ## Specific topics
 
-* Code structure and documentation
-* Data structure
-* Database structure and hierarchy
-* REST API
-* Access roles and access levels
-* About security
+* [Code structure and documentation](Code-Documentation)
+* [Data structure](Data-Structure)
+* [Database structure and hierarchy](Database-Structure)
+* [REST API](API)
+* [Access roles and access levels](Access)
+* [Security](Security)
+* [Translations](Translations)
 
 ## Core Services documentation
 
-* Tera server service
-* Logging service
-* File transfer service
-* Videorehab service
+* [Teraserver service](TeraServer-Service)
+* [Logging service](Logging-Service)
+* [File transfer service](FileTransfer-Service)
+* [Videorehab service](VideoRehab-Service)
 
 ## References and links
 * [OpenTeraPlus](https://github.com/introlab/openteraplus) (C++ client for OpenTera) 
