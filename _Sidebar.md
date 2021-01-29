@@ -1,4 +1,4 @@
-[Home](wiki)
+[Home]()
 
 **Getting started**
 * [Overview](Architecture_Overview)
