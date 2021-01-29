@@ -1,9 +1,9 @@
 ** [Home](wiki)
 
 **Getting started**
-* [Overview](Architecture Overview)
+* [Overview](Architecture_Overview)
 * [Developers](Developers)
-* [Service Creation](Service Creation)
+* [Service Creation](Service_Creation)
 * [Server Deployment](Deployment)
 
 **Specific topics**
