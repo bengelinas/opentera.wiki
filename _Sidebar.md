@@ -3,19 +3,20 @@
 **Getting started**
 * [Overview](Architecture_Overview)
 * [Developers](Developers)
-* [Service Creation](Service_Creation)
+* [Service Creation](Service-Creation)
 * [Server Deployment](Deployment)
 
 **Specific topics**
-* Code documentation
-* Data structure
-* Database structure
-* REST API
-* Access roles and access levels
-* About security
+* [Code documentation](Code-Documentation)
+* [Data structure](Data-Structure)
+* [Database structure](Database-Structure)
+* [REST API](API)
+* [Access roles](Access)
+* [Security](Security)
+* [Translations](Translations)
 
 **Core Services**
-* Tera server service
-* Logging service
-* File transfer service
-* Videorehab service
+* [Teraserver](TeraServer-Service)
+* [Logging](Logging-Service)
+* [File transfer](FileTransfer-Service)
+* [Videorehab](Videorehab-Service)
