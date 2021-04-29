@@ -10,8 +10,8 @@ OpenTera is a micro-services based backend primarily built to support research p
 
 To address those common features, OpenTera was designed with an architecture based as much as possible on recognized standards and best practices.
 
-## What can OpenTera can do for you?
-In its essence, OpenTera provides an adaptable data structure on which you can base your developments. With it's modular and service-based design, it's possible to tailor specific needs based on the OpenTera framework.
+## What can OpenTera do for you?
+In its essence, OpenTera provides an adaptable data structure on which you can base your developments. With its modular and service-based design, it is possible to tailor specific needs based on the OpenTera framework.
 
 Applications of the OpenTera backend are not limited to research projects, and could also be applied in a clinical environment, where clinicians have to communicate with patients. Such fields include but are not limited to: tele-rehabilibation (physical, social, mental), robotic tele-operation and remote activity monitoring.
 
@@ -40,6 +40,6 @@ Applications of the OpenTera backend are not limited to research projects, and c
 * [Videorehab service](VideoRehab-Service)
 
 ## References and links
-* [OpenTeraPlus](https://github.com/introlab/openteraplus) (C++ client for OpenTera) 
+* [OpenTeraPlus](https://github.com/introlab/openteraplus) (Qt C++ client for OpenTera) 
 
 
