@@ -1,3 +1,5 @@
 # OpenTera Architecture Overview
 
-![ ](images/Linux/coming_soon.PNG)
+The following diagram presents the global OpenTera software architecture.
+
+![ ](https://github.com/introlab/opentera/blob/dev/teraserver/docs/images/OpenTera_Global.svg)
