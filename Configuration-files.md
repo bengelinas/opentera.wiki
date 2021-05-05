@@ -1,8 +1,8 @@
-Each service, including the core module, TeraServer, has an associated config file.
+Each service, including the core module, [TeraServer](TeraServer-Service), has an associated config file.
 
 The details of those files are presented in each of the service. 
 
-For the core module, TeraServer, there's 2 configuration files: the main configuration file and the NGINX configuration files.
+For the core module, [TeraServer](TeraServer-Service), there are 2 configuration files: the main configuration file and the NGINX configuration files.
 
 # Core module - Configuration file 
 The development configuration file can be found [here](https://github.com/introlab/opentera/blob/main/teraserver/python/config/TeraServerConfig.ini). It is a JSON-formatted file, separated in different sections. The following describe the required sections, and the parameters in each of them.
