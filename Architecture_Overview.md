@@ -9,7 +9,7 @@ A modular architecture based on open-source projects and standards is used. Each
 ***
 
 ## Core module (OpenTera - TeraServer)
-The core module is simply the manager of all the other components of the system. Internally, it is itself represented as a service, especially when it comes to [access and roles](../Access).
+The core module is simply the manager of all the other components of the system. Internally, it is itself represented as a service, especially when it comes to [access and roles](Access).
 
 OpenTera server is fully written in Python, and the main script (TeraServer.py) basically starts and configure the components of the system based on the [configuration file](../Configuration-files).
 
