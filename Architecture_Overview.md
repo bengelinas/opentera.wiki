@@ -13,6 +13,8 @@ The core module is simply the manager of all the other components of the system.
 
 OpenTera server is fully written in Python, and the main script (TeraServer.py) basically starts and configure the components of the system based on the [configuration file](Configuration-files).
 
+More information on this module can be found [here](TeraServer-Service).
+
 ***
 
 ## Modules
