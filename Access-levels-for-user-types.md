@@ -6,6 +6,7 @@ Since the core module of OpenTera (TeraServer) is basically a service by itself,
 As users, participants, devices and services only have access to their particular API, roles are not defined the same depending on the API.
 
 The tables below use this legend:
+
  ![ True](images/on_.png) : Role has access to that feature
  
  ![False](images/off.png) : Role doesn't has access to that feature
