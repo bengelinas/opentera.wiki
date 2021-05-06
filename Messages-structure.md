@@ -62,7 +62,7 @@ Event indicating that a specific session was terminated.
 Those events are generated or used to communicate with some of the modules and systems service in the OpenTera platform.
 
 #### [`DatabaseEvent`](https://github.com/introlab/opentera_messages/blob/master/proto/DatabaseEvent.proto)
-Event generated when a database change (insert, update, delete, create) occurred.
+Event generated when a database change (update, delete, create) occurred. Also see the [database objects](Database-Structure) for the model names.
 
 #### [`LogEvent`](https://github.com/introlab/opentera_messages/blob/master/proto/LogEvent.proto)
 Event sent to the [logging service](Logging-Service) to add a system log in the log archive.
