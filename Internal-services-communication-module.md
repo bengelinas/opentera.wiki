@@ -16,7 +16,7 @@ Static variables are defined in the [RedisVars](https://github.com/introlab/open
 
 While, in theory, any variables can be used and set using this scheme, it is recommended to define those variables in the [RedisVars](https://github.com/introlab/opentera/blob/main/teraserver/python/opentera/redis/RedisVars.py) file to ease the documentation and following of those variables.
 
-As of now, dynamic variables names are used to authorize or not an incoming [websocket](Websockets-communication) connection. In that case, when a [login](Login-and-authentification) is requested, the current session id is stored in the Redis database and used to validate that the websocket is allowed to connect.
+As of now, dynamic variables names are used to authorize or not an incoming [websocket](Websockets-communication) connection. In that case, when a [login](Login-and-authentication) is requested, the current session id is stored in the Redis database and used to validate that the websocket is allowed to connect.
 
 ### Publish / Subscribe scheme (Asynchronous communication)
 Using "topics", the internal services communication allows for a publish / subscribe scheme where a publisher (for example, a service or a module updating the online status of an user) will update a specific topic name and where a subscriber (for example, a service who wants to do something when an user gets offline) can receive an event when that specific topic value is changed.
