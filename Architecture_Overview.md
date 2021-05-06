@@ -9,7 +9,7 @@ A modular architecture based on open-source projects and standards is used. Each
 ***
 
 ## Core module (OpenTera - TeraServer)
-The core module is simply the manager of all the other components of the system. Internally, it is itself represented as a service, especially when it comes to [access and roles](Access).
+The core module is simply the manager of all the other components of the system. Internally, it is itself represented as a service, especially when it comes to [access and roles](Access-levels-for-user-types).
 
 OpenTera server is fully written in Python, and the main script (TeraServer.py) basically starts and configure the components of the system based on the [configuration file](Configuration-files).
 
@@ -41,7 +41,7 @@ More information on this module can be found [here](Websockets-communication).
 ### REST API module
 This module, based on the [Flask web framework](https://flask.palletsprojects.com), provides the [Main OpenTera REST API](Main-OpenTera-REST-API) that clients can use to request and update information from the server.
 
-Various [authentication schemes](Login-and-authentification) can be used to access restricted API calls. Depending on the [roles](Access) of the requester, return values will either be filtered to include only accessible items or fully denied.
+Various [authentication schemes](Login-and-authentification) can be used to access restricted API calls. Depending on the [roles](Access-levels-for-user-types) of the requester, return values will either be filtered to include only accessible items or fully denied.
 
 More information on this module and API can be found [here](Main-OpenTera-REST-API).
 
