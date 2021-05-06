@@ -37,7 +37,7 @@ Supported authentication depends on the [API level](API) that is accessed.
   * A device token is permanent: the device will use the same token for every request. It must be stored somewhere safe on the device. See [`TeraDevice`](Database-Structure)
   * Only an enabled device (`device_enabled` in the `TeraDevice` database object) will be able to authenticate.
 
-* **Token request argument**: 
+* **Token request argument**: Instead of using the HTTP `Authorization` header, it is also possible to append the token to a request by using the `token` argument.
 
 * **Certificates**: **TO BE DOCUMENTED SOON**
 
@@ -45,12 +45,24 @@ Supported authentication depends on the [API level](API) that is accessed.
 * **Token Bearer**: Using the HTTP `Authorization` header in a request, it is possible to use a token for authentication for services:
   * The `<type>` value must be set to `OpenTera` and the `<credentials>` must contain a valid token. 
   * A service token is permanent: the service will use the same token for every request. See [`TeraService`](Database-Structure)
-  * Only an enabled device (`device_enabled` in the `TeraDevice` database object) will be able to authenticate.
+  * Only an service device (`service_enabled` in the `TeraService` database object) will be able to authenticate.
+
+* **Token request argument**: Instead of using the HTTP `Authorization` header, it is also possible to append the token to a request by using the `token` argument.
 
 * **Certificates**: **TO BE DOCUMENTED SOON**
-
 
 ***
 
 ## Login
-Even if the replies can vary a little depending on the [API level](API) being accessed, the login process is similar in each case.
+Even if the replies can vary a little depending on the [API level](API) being accessed, the login process is similar in each case. The login process is needed to get the [websocket](Websockets-communication), basic information about the logged on object and to get a dynamic token, if required, depending on the API level (see above).
+
+Depending on the authentication scheme and the application, the login process might be optional. Without logging in, as long as the authentication scheme is respected, all API calls can proceed.
+
+**Important note**: A user, participant or device will not come online in regards to the [User Manager Module](UserManager-module) unless a [websocket connection](Websockets-communication) is established. This is by design and by the fact that the REST API, by definition, is a stateless and asynchronous system, and thus OpenTera doesn't have any way to know if a user, participant or device is still there at the other end.
+
+The login process can be summarized as:
+1. Make a request with the correct authentication scheme to the `login` [API](API)
+2. If the object type is enabled (see [database objects](Database-Structure)) and if the login credentials are valid, a return value containing at least the `_name`, the `_uuid` and the `websocket_url` will be returned. See the [REST API](API) for the specific return values for each of the specific `login` functions
+3. Optionally, the client may connect to the `websocket_url`. There is a 60 seconds window to establish the connection, otherwise it will be denied. That url can only be used once: once a client is connected, it will not be available for further connections.
+
+While recommended, a call to the `logout` is optional. When logging out, clean-up and dynamic token disabling will occur. If a websocket connection has been established, it will not close automatically - the client will need to close that connection after or before the `logout` call.
