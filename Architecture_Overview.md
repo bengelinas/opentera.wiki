@@ -21,7 +21,7 @@ More information on this module can be found [here](TeraServer-Service).
 Components that are used internally by the core module and do not need to be directly referenced or accessed by other services in the system are called modules. Each of the specific module has a defined role and can communicate with other modules or services in the system using the [internal services communication module](Internal-services-communication-module).
 
 ### Login and UserManager module
-As hinted by their names, those modules provides the required login validation check and keep a registry of currently logged-in users, participants and devices. See [Login and authentication](Login-and-authentification) for further information on the available login types and sequence.
+As hinted by their names, those modules provides the required login validation check and keep a registry of currently logged-in users, participants and devices. See [Login and authentication](Login-and-authentication) for further information on the available login types and sequence.
 
 #### Login module
 Simply put, this module provides authentication for the various main user types in the platform (users, participants, devices and services). It is in charge to generate temporary access token (if that mechanism is used) and invalidates them when they expire.
@@ -41,7 +41,7 @@ More information on this module can be found [here](Websockets-communication).
 ### REST API module
 This module, based on the [Flask web framework](https://flask.palletsprojects.com), provides the [Main OpenTera REST API](Main-OpenTera-REST-API) that clients can use to request and update information from the server.
 
-Various [authentication schemes](Login-and-authentification) can be used to access restricted API calls. Depending on the [roles](Access-levels-for-user-types) of the requester, return values will either be filtered to include only accessible items or fully denied.
+Various [authentication schemes](Login-and-authentication) can be used to access restricted API calls. Depending on the [roles](Access-levels-for-user-types) of the requester, return values will either be filtered to include only accessible items or fully denied.
 
 More information on this module and API can be found [here](Main-OpenTera-REST-API).
 
