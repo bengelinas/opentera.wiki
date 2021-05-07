@@ -1,3 +1,15 @@
 # Database Structure
 
-![ ](images/Linux/coming_soon.PNG)
+## Database schema
+
+
+## Database manager
+
+### Access verification
+
+## Objects models
+
+### Base model
+
+### Naming convention
+
