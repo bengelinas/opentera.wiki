@@ -34,16 +34,16 @@ More information on this module can be found [here](UserManager-module).
 ### Websockets module
 This module manages the websockets connection, from authentication to communication to and from each of them. It is based on the [Twisted engine](https://twistedmatrix.com/) and provides the required factories and event to properly handle websocket connections.
 
-In the OpenTera platform, websockets are used in a one-way communication channel to send [messages](Messages-structure) from the server to the clients. Client communication with the server uses the [Main OpenTera REST API](Main-OpenTera-REST-API).
+In the OpenTera platform, websockets are used in a one-way communication channel to send [messages](Messages-structure) from the server to the clients. Client communication with the server uses the [Main OpenTera REST API](API).
 
 More information on this module can be found [here](Websockets-communication).
 
 ### REST API module
-This module, based on the [Flask web framework](https://flask.palletsprojects.com), provides the [Main OpenTera REST API](Main-OpenTera-REST-API) that clients can use to request and update information from the server.
+This module, based on the [Flask web framework](https://flask.palletsprojects.com), provides the [Main OpenTera REST API](API) that clients can use to request and update information from the server.
 
 Various [authentication schemes](Login-and-authentication) can be used to access restricted API calls. Depending on the [roles](Access-levels-for-user-types) of the requester, return values will either be filtered to include only accessible items or fully denied.
 
-More information on this module and API can be found [here](Main-OpenTera-REST-API).
+More information on this module and API can be found [here](API).
 
 ### Database module
 This module manages access to the various [database objects](Database-Structure). When requesting information from the database, functions in that module ensure filtering of the returned values (or builds an appropriate query to filter directly in the database) so that the requester access levels are properly handled.
@@ -58,7 +58,7 @@ This module can also automatically launch external services as stand-alone proce
 ***
 
 ## System services
-Those services are features that are shared by modules and external services. Each of them serves a specific purpose and will run in a separate process. Communication between modules and services will be done using the [Main OpenTera REST API](Main-OpenTera-REST-API) and the [internal communication protocols - subscribe-publish](Internal-services-communication-module).
+Those services are features that are shared by modules and external services. Each of them serves a specific purpose and will run in a separate process. Communication between modules and services will be done using the [Main OpenTera REST API](API) and the [internal communication protocols - subscribe-publish](Internal-services-communication-module).
 
 ### File transfer service
 The file transfer service is a service that manages file transfers (upload and download) within OpenTera. It allows other services to upload files in a central repository. While specific services can also implements file storage and indexing, this service can be used to quickly reuse components.
