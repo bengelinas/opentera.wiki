@@ -1,7 +1,7 @@
 [Home]()
 
 **Getting started**
-* [Overview](Architecture_Overview)
+* [Overview](Architecture-Overview)
 * [Developers](Developers)
 * [Service Creation](Service-Creation)
 * [Server Deployment](Deployment)
