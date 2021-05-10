@@ -17,7 +17,7 @@ Applications of the OpenTera backend are not limited to research projects, and c
 
 ## Getting started
 
-* [Architecture overview](Architecture_Overview)
+* [Architecture overview](Architecture-Overview)
 * [Development setup guides](Developers)
 * [Creating a new service based on OpenTera](Service-Creation)
 * [Deploying OpenTera on a server](Deployment)
