@@ -2,6 +2,7 @@
 An SQL database, supported [PostgreSQL](https://www.postgresql.org/), is at the core of the OpenTera platform. The database stores all the data and establish all the relationship between the different database objects in the system.
 
 ### Database objects
+![OpenTera Database Objects](images/OpenTera_Objects.png)
 
 ### Database schema
 The following image displays the current database schema.
