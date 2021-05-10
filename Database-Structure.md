@@ -2,7 +2,41 @@
 An SQL database, supported [PostgreSQL](https://www.postgresql.org/), is at the core of the OpenTera platform. The database stores all the data and establish all the relationship between the different database objects in the system.
 
 ### Database objects
+The following image shows the different objects used in OpenTera and their relationship to each other. 
 ![OpenTera Database Objects](images/OpenTera_Objects.png)
+There are 4 objects that are considered to be core objects (or user types):
+* **Users**: the main users of the platform. In a typical application, they are the ones who will need to visualize the data, create and manage participants, projects and sites and interact with the other core objects. As such, they have access to almost every database objects from their [API](API), depending on their [access levels](Access-levels-for-user-types).
+
+* **Participants**: the participants who receive a service from the OpenTera platform. Managed by one or multiple users, they are usually the ones who interact with the system, but have a very limited access to the platform. They [API](API) is limited by design, and they can only interact with objects that are directly related to them.
+
+* **Devices**: devices represents physical devices, whether sensors, robots or any other devices, that can feed data into OpenTera or be used in a session by a participant. Similar to the participants, they can only interact with objects directly related to them. Each device has an associated **device type** which can categorize each device and be used to implement specific behavior based on that type.
+
+* **Services**: services are the main components of OpenTera. A service can be defined as a stand-alone software interacting with OpenTera in multiple ways, and providing specific features, data analysis, data storage, data visualization and controls to meet the needs of specific projects. Services usually run on the same server, but that is not a requirement.
+
+The other objects are the following:
+* **Sites**: a site can represents a physical site, a team that shares common projects or any logical association making sense in the context of use of the platform. Each site can have one or more projects associated to it. In the [main OpenTera service](TeraServer-Service), [access roles](Services-Access) are defined as such that an usergroup can be 'admin' or 'user' in a site, granting different [access level](Access-levels-for-user-types) depending on that role.
+
+* **Projects**: each project can represent either a project, a group of participants with a common categorization, a team or any logical association making sense in the context of use of the platform. Each participant must be associated to a project. In the [main OpenTera service](TeraServer-Service), [access roles](Services-Access) are defined as such that an usergroup can be 'admin' or 'user' in a project, granting different [access level](Access-levels-for-user-types) depending on that role.
+
+* **Groups**: a group is a logical way to organize participants. A participant doesn't need to be part of a group, and their use is optional. Groups are similar to file folders.
+
+* **Sessions**: sessions are the main organizational units for collected data. Whatever the kind of data is an event, a device data or any other, must be associated to a session. A session can includes participants, users and devices as invitees, and can involve or not a particular service.
+
+* **Assets**: assets represent various data files, be it device data, pictures, videos or any other kind of data. Usually, an asset involve storage of a physical file, though it might also represents a processing result or a report. Each asset needs to be associated to a session.
+
+* **Events**: events happens in a session. They can include, to only name a few, session start/stop, specific time stamping and/or invitees leaving or joining a session. Events are timestamped and associated to a session.
+
+* **Tests**: "_Work in progress_" tests represents evaluation and answers to specific questions. They are attached to a session and can be filled out in a session, before or after that session. The client is in charge of displayed a test based on its [structure](Form-Structure).
+
+* **Service configs**: specific configuration of a service that will be sent to it when a session requesting that service is created. This can be a general configuration, or a specific configuration linked to an installation (be it hardware or software) ID. For example, the currently video source could be used as a specific configuration as it is machine dependent (whether or not the camera is available or not on that system).
+
+* **Service roles**: the roles that a specific service can have. Those roles can be assigned to user groups, participant groups or devices. See [service access](Services-Access) for more information about service roles.
+
+* **Session types**: each session needs to be of a specific type. The session type can be used to simply categorize a session, but can also specify some session parameters to adjust the layout of the session, or some features available in that session (for example, to allow video recording in a session using the [video rehab](Videorehab-Service) service).
+
+* **User preferences**: preferences can be stored on the server for each specific client. This allows to have the same preferences on each of the specific installation of that client, even if not on the current system.
+
+* **User groups**: user groups define which [access](Services-Access) are available for users of that group. In the [main OpenTera service](TeraServer-Service), such access are linked to [site and project roles](Access-levels-for-user-types). A user can be part of multiple user groups. When computing access, the higher access level always overcome the lower access level.
 
 ### Database schema
 The following image displays the current database schema.
