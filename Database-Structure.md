@@ -40,7 +40,7 @@ The other objects are the following:
 
 ### Database schema
 The following image displays the current database schema.
-![Database schema](https://github.com/introlab/opentera/blob/main/teraserver/docs/database/OpenTera.jpg)
+![Database schema](https://github.com/introlab/opentera/blob/main/teraserver/docs/database/opentera_dbschema.png)
 
 ## Objects models
 OpenTera uses an object relational mapper (ORM) based on [SQLAlchemy](https://www.sqlalchemy.org/). Database upgrades are managed using [Alembic](https://alembic.sqlalchemy.org). 
@@ -48,14 +48,35 @@ OpenTera uses an object relational mapper (ORM) based on [SQLAlchemy](https://ww
 Each of the database object has an [associated model](https://github.com/introlab/opentera/tree/main/teraserver/python/opentera/db/models), which defines the structure of the underlying database table and relationship, and also allows to directly manipulate those objects from the code without having to execute SQL queries directly from the code.
 
 ### Objects structure
+Each object has its own model. Those model provide the database structure underlying each object, and provide some utility functions to query more information or related information from a specific object.
 
+The model doesn't provide any access-level filtering, and is not considered to be safe in that regard if objects are used without using the database manager (see below).
 
 ### Base model
+Each object model inherits from a base model. That base model provides helper functions that can be re-implemented, if needed, by the child object. This also ensures that each model has at least some common basic functions, easing the development and readability of codes. The following functions are part of the base model:
+
+* **`to_json` and `from_json`**: serialize / unserialize the object in a JSON-formatted string. The function browse each of the properties of the object (including relationships) to generate that string or to create an object with values based on that string. A list of `ignore_fields` can be provided if not all fields of an object need to be serialized / unserialized. Usually, an inherited model will filter out their relationships information, as this could lead to circular references.
+
+* **`clean_values`**: removes all values, in a `dict`, that are not part of that particular object
+
+* **`get_count`**: returns the current number of entries in the underlying table in the database for that object
+
+* **`update`, `commit`, `insert` and `delete`**: executes the operation with that object. Those are helper functions and allows for customization in inherited models.
 
 ### Naming convention
+The following naming convention is used when defining a new model:
+* Model name starts with a service identifier (for example `Tera` is used for the [main OpenTera service](TeraServer-Service)), followed by the data object name
+* Underlying table name starts with a `t_` value, and contains the object name. If spaces are required, they are replaced with `_`
+* A main `id` needs to be defined for each object. That `id` should start with `id_` followed by the object name
+* Related `ids` coming from the relationships also follow the above convention
+* Each of the model property (column) should be prefixed with `<model_name>_`
+* Each of the model relationship should also be prefixed with `<model_name>_` and followed by the related object name
+
+### Version conflicts
+To prevent version conflicts at the database level, a column `version_id` is automatically added by the `BaseModel` to each table. On each `update` or `insert` query, that column is timestamped with the current time. By doing so, if another operation is started while the previous one is in progress, the second operation will fail as the data integrity will not be respected.
 
 ## Database manager
+Inside the Database module, a database manager was created to manage the database connection, to generate [events](Messages-structure) when database objects are edited and to provide access verification on objects when required. The database manager also creates the default database (when detecting that some tables are not present) and database upgrade (using [Alembic](https://alembic.sqlalchemy.org)).
 
 ### Access verification
-
-
+Instead of manipulating database objects directly, an additional layer was build to filter queries and thus restrain the information returned depending on the [access levels](Access-levels-for-user-types). Those access objects are available directly inside the [Database module](https://github.com/introlab/opentera/tree/main/teraserver/python/modules/DatabaseModule)
