@@ -40,7 +40,7 @@ The other objects are the following:
 
 ### Database schema
 The following image displays the current database schema.
-![Database schema](https://github.com/introlab/opentera/blob/main/teraserver/docs/database/opentera_dbschema.png)
+![Database schema](https://github.com/introlab/opentera/blob/dev/teraserver/docs/database/opentera_dbschema.png)
 
 ## Objects models
 OpenTera uses an object relational mapper (ORM) based on [SQLAlchemy](https://www.sqlalchemy.org/). Database upgrades are managed using [Alembic](https://alembic.sqlalchemy.org). 
