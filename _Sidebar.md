@@ -1,4 +1,4 @@
-[Home]()
+[Home](Home)
 
 **Getting started**
 * [Overview](Architecture-Overview)
