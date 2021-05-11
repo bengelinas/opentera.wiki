@@ -15,31 +15,35 @@ In its essence, OpenTera provides an adaptable data structure on which you can b
 
 Applications of the OpenTera backend are not limited to research projects, and could also be applied in a clinical environment, where clinicians have to communicate with patients. Such fields include but are not limited to: tele-rehabilibation (physical, social, mental), robotic tele-operation and remote activity monitoring.
 
-## Getting started
+**Getting started**
+* [OpenTera architecture overview](Architecture-Overview)
+* [Deploying on a server](Deployment)
 
-* [Architecture overview](Architecture-Overview)
-* [Development setup guides](Developers)
-* [Creating a new service based on OpenTera](Service-Creation)
-* [Deploying OpenTera on a server](Deployment)
-
-## Specific topics
-
-* [Code structure and documentation](Code-Documentation)
-* [Data structure](Data-Structure)
-* [Database structure and hierarchy](Database-Structure)
+**Specific topics**
 * [REST API](API)
-* [Access roles and access levels](Access)
-* [Security](Security)
+* [OpenTera Access roles](Access-levels-for-user-types)
+* [About security](Security)
 * [Translations](Translations)
 
-## Core Services documentation
+**Developers**
+* [Getting started](Developers)
+* [Creating a new service](Service-Creation)
+* [Code documentation](Code-Documentation)
+* [Database structure](Database-Structure)
+* [Forms structure](Form-Structure)
+* [Internal services communication](Internal-services-communication-module)
+* [Login and authentication](Login-and-authentication)
+* [Messages structure](Messages-structure)
+* [Service roles](Services-Access)
+* [Websockets](Websockets-communication)
+* [Running tests](Running-tests)
 
-* [Teraserver service](TeraServer-Service)
-* [Logging service](Logging-Service)
-* [File transfer service](FileTransfer-Service)
-* [Videorehab service](VideoRehab-Service)
+**System Services and modules**
+* [File transfer](FileTransfer-Service)
+* [Logging](Logging-Service)
+* [Teraserver](TeraServer-Service)
+* [UserManager module](UserManager-module)
+* [Videorehab](Videorehab-Service)
 
 ## References and links
 * [OpenTeraPlus](https://github.com/introlab/openteraplus) (Qt C++ client for OpenTera) 
-
-
