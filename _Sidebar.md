@@ -17,13 +17,15 @@
 * [Database structure](Database-Structure)
 * [Forms structure](Form-Structure)
 * [Internal services communication](Internal-services-communication-module)
+* [Login and authentication](Login-and-authentication)
 * [Messages structure](Messages-structure)
 * [Service roles](Services-Access)
 * [Websockets](Websockets-communication)
 * [Running tests](Running-tests)
 
-**System Services**
+**System Services and modules**
 * [File transfer](FileTransfer-Service)
 * [Logging](Logging-Service)
 * [Teraserver](TeraServer-Service)
+* [UserManager module](UserManager-module)
 * [Videorehab](Videorehab-Service)
