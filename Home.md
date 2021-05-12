@@ -28,7 +28,7 @@ Applications of the OpenTera backend are not limited to research projects, and c
 **Developers**
 * [Getting started](Developers)
 * [Creating a new service](Service-Creation)
-* [Code documentation](Code-Documentation)
+* [Code and folders structure](Code-Structure)
 * [Database structure](Database-Structure)
 * [Forms structure](Form-Structure)
 * [Internal services communication](Internal-services-communication-module)
