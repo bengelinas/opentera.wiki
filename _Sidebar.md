@@ -12,8 +12,8 @@
 
 **Developers**
 * [Getting started](Developers)
-* [Service Creation](Service-Creation)
-* [Code documentation](Code-Documentation)
+* [Service creation](Service-Creation)
+* [Code and folders structure](Code-Structure)
 * [Database structure](Database-Structure)
 * [Forms structure](Form-Structure)
 * [Internal services communication](Internal-services-communication-module)
