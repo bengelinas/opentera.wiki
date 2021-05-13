@@ -1,4 +1,4 @@
-# Getting Started for Developers - Windows 10 x64 Edition
+# Getting Started for Developers - Windows 10
 ## Pre-requisites
 To get started on Windows, the following components are needed:
 * [Git](https://git-scm.com) required to get the code. Optionally, a helper software such as [TurtoiseGit](https://tortoisegit.org/) or [GitHub Desktop](https://desktop.github.com/) could be used.
