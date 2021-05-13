@@ -5,8 +5,9 @@
 * [Server Deployment](Deployment)
 
 **Specific topics**
-* [REST API](API)
+* [Configuration files](Configuration-files)
 * [OpenTera Access roles](Access-levels-for-user-types)
+* [REST API](API)
 * [Security](Security)
 * [Translations](Translations)
 
