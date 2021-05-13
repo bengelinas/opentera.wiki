@@ -20,8 +20,9 @@ Applications of the OpenTera backend are not limited to research projects, and c
 * [Deploying on a server](Deployment)
 
 **Specific topics**
-* [REST API](API)
+* [Configuration files](Configuration-files)
 * [OpenTera Access roles](Access-levels-for-user-types)
+* [REST API](API)
 * [About security](Security)
 * [Translations](Translations)
 
