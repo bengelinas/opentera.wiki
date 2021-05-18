@@ -1,7 +1,7 @@
 # Getting Started for Developers - Mac OS
 ## Pre-requisites
 To get started on Mac, the following components are needed:
-* Latest version of Xcode from the app store
+* Latest version of Xcode from the App Store
 * [Git](https://git-scm.com) required to get the code.
 * [CMake](https://cmake.org) required to build the python environment and [translations](Translations).
 * [Miniconda 3](https://conda.io/miniconda.html) required to build the python environment
