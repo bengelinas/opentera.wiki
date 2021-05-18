@@ -29,12 +29,14 @@ Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs
 
 ### Installing PostgreSQL
 Download and install the latest [PostgreSQL Server](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
-Alternatively you can also install it with brew by following [these instructions](https://wiki.postgresql.org/wiki/Homebrew)
+Alternatively you can also install it with brew by following [these instructions](https://wiki.postgresql.org/wiki/Homebrew).
 
 ### Installing Redis Server
 Simply execute the following command (or install it using your favorite package manager):
-```
-sudo apt-get install redis-server
+```bash
+brew update
+brew install redis
+brew services start redis
 ```
 
 If you are setting a user and a password, you will need to adjust the [configuration files](Configuration-files) accordingly.
@@ -42,11 +44,9 @@ If you are setting a user and a password, you will need to adjust the [configura
 ### Installing (and running) NGINX
 Simply execute the following command (or install it using your favorite package manager):
 ```
-sudo apt-get install nginx
+brew install nginx
 ```
-By default, nginx will be installed as a service. As such, you will have to properly configure it with the [NGINX config files](https://github.com/introlab/opentera/tree/main/teraserver/python/config) in the right path.
-
-Alternatively, you could also disable the nginx service and run it manually when required with the shell script `start_nginx.sh` provided [here](https://github.com/introlab/opentera/tree/main/teraserver/python/config).
+The nginx server can be started manually when required with the shell script `start_nginx.sh` provided [here](https://github.com/introlab/opentera/tree/main/teraserver/python/config).
 
 ### Installing Qt Creator
 While this step is optional, it could ease the environment building process.
