@@ -29,7 +29,7 @@ Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs
 
 ### Installing PostgreSQL
 Download and install the latest [PostgreSQL Server](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
-
+Alternatively you can also install it with brew by following [these instructions](https://wiki.postgresql.org/wiki/Homebrew)
 
 ### Installing Redis Server
 Simply execute the following command (or install it using your favorite package manager):
