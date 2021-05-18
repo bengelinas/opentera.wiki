@@ -25,7 +25,7 @@ brew install nodejs cmake
 ```
 
 ### Installing Miniconda
-MiniConda isn't available in a Linux repository. You will need to [download the bash installer script](https://conda.io/en/latest/miniconda.html#linux-installers) and follow the [installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#installing-on-linux).
+Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs.conda.io/en/latest/miniconda.html). 
 
 ### Installing PostgreSQL
 Simply execute the following command (or install it using your favorite package manager):
