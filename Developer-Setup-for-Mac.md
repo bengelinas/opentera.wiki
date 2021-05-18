@@ -42,8 +42,8 @@ brew services start redis
 If you are setting a user and a password, you will need to adjust the [configuration files](Configuration-files) accordingly.
 
 ### Installing (and running) NGINX
-Simply execute the following command (or install it using your favorite package manager):
-```
+Simply execute the following command (homebrew must be installed):
+```bash
 brew install nginx
 ```
 The nginx server can be started manually when required with the shell script `start_nginx.sh` provided [here](https://github.com/introlab/opentera/tree/main/teraserver/python/config).
