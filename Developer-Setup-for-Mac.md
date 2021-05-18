@@ -127,7 +127,7 @@ If using PyCharm, the correct Python interpreter and environment will need to be
   1. Open PyCharm, loading the project from `<base folder>/teraserver/python`
   2. In `Files -> Settings-> Project : python -> Python Interpreter`, click on the `Show all` option in the selection bar.
   3. In the `Virtualenv` tab, choose the existing environment. Change the interpreter to the following :
-`...\teraserver\python\env\python-3.8\python.exe`  
+`...\teraserver\python\env\python-3.8\python`  
 The end result should look like this :  
 ![ ](images/Windows/PyCharm.PNG)
 
