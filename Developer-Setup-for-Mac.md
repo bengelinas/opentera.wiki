@@ -25,14 +25,11 @@ brew install nodejs cmake
 ```
 
 ### Installing Miniconda
-Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs.conda.io/en/latest/miniconda.html). 
+Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html). Make sure you have an installation in the ~/miniconda3 directory. 
 
 ### Installing PostgreSQL
-Simply execute the following command (or install it using your favorite package manager):
-```
-sudo apt-get install postgresql
-```
-If you need to change the default password, it will also needs to be changed in the [configuration files]((Configuration-files).
+Download and install the latest [PostgreSQL Server](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
+
 
 ### Installing Redis Server
 Simply execute the following command (or install it using your favorite package manager):
