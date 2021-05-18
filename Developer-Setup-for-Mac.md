@@ -25,7 +25,8 @@ brew install nodejs cmake
 ```
 
 ### Installing Miniconda
-Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html). Make sure you have an installation in the ~/miniconda3 directory. 
+Download and install the latest [Miniconda with Python 3.8 for OSX](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html). 
+>Make sure you have an installation in the ~/miniconda3 directory. 
 
 ### Installing PostgreSQL
 Download and install the latest [PostgreSQL Server](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
