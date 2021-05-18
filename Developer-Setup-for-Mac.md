@@ -16,7 +16,7 @@ To get started on Mac, the following components are needed:
 * Visit [the App Store](https://apps.apple.com/us/app/xcode/id497799835) and download the latest Xcode version.
 
 ### Install Homebrew package manager
-* Visit [The Homebrew Page](https://brew.sh/) and follow the installation procedure
+* Visit [The Homebrew Page](https://brew.sh/) and follow the installation procedure.
 
 ### Installing git, cmake and nodejs
 Git is already installed with Xcode. CMake and nodejs can be installed with brew by running the following command in a terminal:
