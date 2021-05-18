@@ -6,11 +6,11 @@ To get started on Mac, the following components are needed:
 * [CMake](https://cmake.org) required to build the python environment and [translations](Translations).
 * [Miniconda 3](https://conda.io/miniconda.html) required to build the python environment
 * [PostgreSQL](https://www.postgresql.org/download/) for the [database backend](Database-Structure)
-* [Redis Server](https://github.com/tporadowski/redis/releases) for the [internal communication system](Internal-services-communication-module)
+* [Redis Server](https://redislabs.com/) for the [internal communication system](Internal-services-communication-module)
 * [NGINX](https://nginx.org/en/download.html) for the system routing
 * [Node.js](https://nodejs.org) required for the [VideoRehab service](Videorehab-Service)
 * (Optional) [Qt Creator](https://www.qt.io/download) for a UI to execute the `cmake` command
-* (Optional) [PyCharm](https://www.jetbrains.com/pycharm/) for a development UI (very recommended, though you could, in theory, use any other IDE or text editor)
+* (Optional) [PyCharm](https://www.jetbrains.com/pycharm/) for a integrated development environment (IDE) (very recommended, though you could, in theory, use any other IDE or text editor)
 
 ### Installing Xcode
 * Visit [the App Store](https://apps.apple.com/us/app/xcode/id497799835) and download the latest Xcode version.
