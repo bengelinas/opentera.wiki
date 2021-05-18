@@ -1,7 +1,7 @@
 # Getting Started for Developers - Mac OS
 ## Pre-requisites
 To get started on Mac, the following components are needed:
-* Latest version of xCode from the app store
+* Latest version of Xcode from the app store
 * [Git](https://git-scm.com) required to get the code.
 * [CMake](https://cmake.org) required to build the python environment and [translations](Translations).
 * [Miniconda 3](https://conda.io/miniconda.html) required to build the python environment
@@ -12,10 +12,16 @@ To get started on Mac, the following components are needed:
 * (Optional) [Qt Creator](https://www.qt.io/download) for a UI to execute the `cmake` command
 * (Optional) [PyCharm](https://www.jetbrains.com/pycharm/) for a development UI (very recommended, though you could, in theory, use any other IDE or text editor)
 
+### Installing Xcode
+* Visit [the App Store](https://apps.apple.com/us/app/xcode/id497799835) and download the latest Xcode version.
+
+### Install Homebrew package manager
+* Visit [The Homebrew Page](https://brew.sh/) and follow the installation procedure
+
 ### Installing git, cmake and nodejs
-Execute the following command (or install it using your favorite package manager):
-```
-sudo apt-get install git cmake nodejs
+Git is already installed with Xcode. CMake and nodejs can be installed with brew by running the following command in a terminal:
+```bash
+brew install nodejs cmake
 ```
 
 ### Installing Miniconda
