@@ -139,6 +139,6 @@ This can simply be done by running the `CreatesCertificates.py` script (directly
 ## Starting the main OpenTera service
 If all the configuration was properly done, you should now be able to run the main script, `TeraServer.py`.
 
-Don't forget to start the NGINX router beforehand and any other component that were not set to auto-run or as a Windows service.
+Don't forget to start the NGINX router beforehand and any other component that were not set to auto-run or as a service.
 
 If all went well, you should be able to see the `About` page in your browser: [https://localhost:40075/about](https://localhost:40075/about)
