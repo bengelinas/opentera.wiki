@@ -32,7 +32,7 @@ Download and install the latest [PostgreSQL Server](https://www.enterprisedb.com
 Alternatively you can also install it with brew by following [these instructions](https://wiki.postgresql.org/wiki/Homebrew).
 
 ### Installing Redis Server
-Simply execute the following command (or install it using your favorite package manager):
+Simply execute the following command (homebrew must be installed first):
 ```bash
 brew update
 brew install redis
@@ -42,7 +42,7 @@ brew services start redis
 If you are setting a user and a password, you will need to adjust the [configuration files](Configuration-files) accordingly.
 
 ### Installing (and running) NGINX
-Simply execute the following command (homebrew must be installed):
+Simply execute the following command (homebrew must be installed first):
 ```bash
 brew install nginx
 ```
