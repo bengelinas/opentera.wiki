@@ -96,16 +96,28 @@ There is a few config files to edit. You should edit each of them and put the co
 * `teraserver/python/services/VideoRehabService/VideoRehabService.json`: make sure to set the "WebRTC - hostname" value to the external server address.
 
 #### nginx configuration
+1. Create nginx configuration file: `sudo nano /etc/nginx/sites-available/opentera`
+2. Copy the `server` section (only) from the `teraserver/python/config/nginx.conf` file. 
+3. Edit the `ssl_certificate`, `ssl_certificate_key`, `ssl_client_certificate` to point to your correct SSL setup.
+4. Edit the `include opentera.conf` line with the full path to the `opentera.conf` file, for example: `/home/baseuser/opentera/teraserver/python/config/opentera.conf;`
+5. Restart the nginx server: `sudo systemctl restart nginx`
 
 #### Service configuration
+TODO. Setup systemd service configuration.
 
 ***
 ## Post installation
+Optional post installation steps.
 
 ***
 ### Local TURN/STUN server
 ***
+TODO. coturn setup instructions.
 
 ***
 ### SSL certificate with LetsEncrypt
 ***
+1. Install certbot agent: `sudo apt-get install certbot`
+2. Install nginx plugin: `sudo apt-get install python3-certbot-nginx`
+3. Run certbot: `sudo certbot --nginx -d (your_host_name)`
+
