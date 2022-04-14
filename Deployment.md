@@ -32,4 +32,43 @@ This section configures the depending packages and software before installing th
 
     > CREATE DATABASE openteralogs WITH OWNER=teraagent;
 
+6. Don't forget to quit the postgres console: `\q`
+
+***
+
+### Redis
+
+***
+
+1. Install redis server: `sudo apt-get install redis-server`
+
+2. (Optional, but strongly recommended) Setup a password to the redis server instance: 
+    > `sudo nano /etc/redis/redis.conf`
+
+    > Edit the line `requirepass` and set your password
+ 
+    > Save, close and restart the redis server: `sudo systemctl restart redis.service`
+
+
+***
+
+### nginx
+
+***
+Only basic configuration is done here - specific OpenTera configuration is done below
+
+1. Install nginx: `sudo apt-get install nginx`
+
+***
+
+### Python environment (using miniconda)
+
+***
+1. Follow the instructions [here­](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html) to download and install miniconda
+
+2. When requested, execute the `conda init` command
+
+3. Close your shell and restart it again
+
+
 
