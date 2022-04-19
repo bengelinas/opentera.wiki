@@ -100,7 +100,9 @@ There is a few config files to edit. You should edit each of them and put the co
 2. Copy the `server` section (only) from the `teraserver/python/config/nginx.conf` file. 
 3. Edit the `ssl_certificate`, `ssl_certificate_key`, `ssl_client_certificate` to point to your correct SSL setup.
 4. Edit the `include opentera.conf` line with the full path to the `opentera.conf` file, for example: `/home/baseuser/opentera/teraserver/python/config/opentera.conf;`
-5. Restart the nginx server: `sudo systemctl restart nginx`
+5. Enable the site by creating a symbolic link into the sites-enabled folder: `sudo ln -s /etc/nginx/sites-available/opentera /etc/nginx/sites-enabled/`
+
+6. Restart the nginx server: `sudo systemctl restart nginx`
 
 #### Service configuration
 TODO. Setup systemd service configuration.
