@@ -105,7 +105,30 @@ There is a few config files to edit. You should edit each of them and put the co
 6. Restart the nginx server: `sudo systemctl restart nginx`
 
 #### Service configuration
-TODO. Setup systemd service configuration.
+TO ensure that OpenTera will run automatically and after a reboot, a systemd service can be created. 
+The `/lib/systemd/system/opentera.service` can be created and edited:
+```
+[Unit]
+Description=OpenTeraServer
+After=network-online.target
+
+[Service]
+User=**PUT THE EXECUTING USER HERE**
+Group=**PUT THE EXECUTING GROUP HERE**
+Environment=PYTHONPATH=**(path to opentera)**/opentera/teraserver/python
+ExecStart=**(path to opentera)**/opentera/teraserver/python/env/python-3.8/bin/python3 **(path to opentera)**/opentera/teraserver/python/TeraServer.py
+WorkingDirectory=**(path to opentera)**/opentera/teraserver/python
+StandardOutput=syslog+console
+StandardError=syslog+console
+Restart=always
+RestartSec=10s
+KillMode=process
+KillSignal=SIGINT
+
+[Install]
+WantedBy=multi-user.target
+
+```
 
 ***
 ## Post installation
