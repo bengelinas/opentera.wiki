@@ -106,7 +106,8 @@ There is a few config files to edit. You should edit each of them and put the co
 
 #### Service configuration
 TO ensure that OpenTera will run automatically and after a reboot, a systemd service can be created. 
-The `/lib/systemd/system/opentera.service` can be created and edited:
+
+1. Create the `/lib/systemd/system/opentera.service` file with the following content:
 ```
 [Unit]
 Description=OpenTeraServer
@@ -129,6 +130,8 @@ KillSignal=SIGINT
 WantedBy=multi-user.target
 
 ```
+2. Enable service: `sudo systemctl enable opentera.service`
+3. Start service: `sudo systemctl start opentera.service`
 
 ***
 ## Post installation
